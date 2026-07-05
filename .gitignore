@@ -1,0 +1,40 @@
+# ClearSheet — root gitignore
+
+# Portable runtimes (downloaded by setup)
+.tools/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-fixed/
+venv/
+.env
+backend/.env
+frontend/.env
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# IDE / OS
+.idea/
+.vscode/
+.cursor/
+.DS_Store
+*.log
+debug-*.log
+
+# Backend runtime data
+backend/data/
+
+# Local debug / test artifacts (not needed for contributors)
+backend/*.jpg
+backend/*.png
+backend/extract_out.txt
+backend/openapi_live.json
+backend/test_upload.pdf
+backend/scripts/tune_v7_preview.png
+backend/scripts/test_photo_out.jpg
