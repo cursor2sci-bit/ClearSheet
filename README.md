@@ -111,3 +111,36 @@ Leave `VITE_BACKEND_URL` empty when the built frontend is served by the backend 
 ## Privacy
 
 Images are sent to Poe's API for processing. Only upload worksheets you have the right to use.
+
+## Publish to GitHub (GitHub Desktop)
+
+The project is already a git repository with an initial commit. To put it on GitHub:
+
+1. Open **GitHub Desktop**
+2. **File → Add local repository**
+3. Choose this folder: `Hand-writing disappear app`
+4. If asked, confirm you want to add the existing repository
+5. Click **Publish repository** (top bar)
+6. Set name (e.g. `clearsheet`) and description
+7. Uncheck **Keep this code private** if you want it public
+8. Click **Publish repository**
+
+Or double-click **`scripts\publish-to-github.bat`** — it opens GitHub Desktop with the same steps.
+
+### What others need to run your app
+
+After cloning from GitHub:
+
+```bat
+scripts\setup.bat
+scripts\start.bat
+```
+
+Copy env files and add API keys (never commit real keys):
+
+```bat
+copy backend\.env.example backend\.env
+copy frontend\.env.example frontend\.env
+```
+
+Edit `backend\.env` with your OpenRouter or Poe API key. See `backend\.env.example` for all options.
